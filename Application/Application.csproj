@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Infraestructure\Infraestructure.csproj" />
+    <ProjectReference Include="..\Utils\Utils.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Remove="Implementations\" />
+    <None Remove="ErrorHandler\" />
+    <None Remove="Mediators\" />
+    <None Remove="Implementations\Generics\" />
+    <None Remove="Implementations\Repositories\" />
+    <None Remove="Mediators\TransactionsMD\" />
+    <None Remove="Implementations\Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Implementations\" />
+    <Folder Include="ErrorHandler\" />
+    <Folder Include="Mediators\" />
+    <Folder Include="Implementations\Generics\" />
+    <Folder Include="Implementations\Repositories\" />
+    <Folder Include="Mediators\TransactionsMD\" />
+    <Folder Include="Implementations\Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="FluentValidation.AspNetCore" Version="11.0.2" />
+    <PackageReference Include="MediatR.Extensions.Microsoft.DependencyInjection" Version="10.0.1" />
+  </ItemGroup>
+</Project>

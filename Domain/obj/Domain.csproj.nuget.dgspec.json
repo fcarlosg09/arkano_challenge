@@ -1,0 +1,118 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Domain/Domain.csproj": {}
+  },
+  "projects": {
+    "/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Domain/Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Domain/Domain.csproj",
+        "projectName": "Domain",
+        "projectPath": "/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Domain/Domain.csproj",
+        "packagesPath": "/Users/carlosfonseca/.nuget/packages/",
+        "outputPath": "/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/carlosfonseca/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/Utils.csproj": {
+                "projectPath": "/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/Utils.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.400/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/Utils.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/Utils.csproj",
+        "projectName": "Utils",
+        "projectPath": "/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/Utils.csproj",
+        "packagesPath": "/Users/carlosfonseca/.nuget/packages/",
+        "outputPath": "/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/carlosfonseca/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.400/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,134 @@
+name: dockercompose11977468697946499998
+services:
+  kafka:
+    depends_on:
+      zookeeper:
+        condition: service_started
+    environment:
+      KAFKA_ADVERTISED_HOST_NAME: kafka
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_BROKER_ID: "1"
+      KAFKA_CFG_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_JMX_PORT: "9991"
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT
+      KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9092
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: "1"
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+    image: confluentinc/cp-enterprise-kafka:5.5.3
+    networks:
+      antifraud-net: null
+    ports:
+    - mode: ingress
+      target: 9092
+      published: "9092"
+      protocol: tcp
+  postgres:
+    container_name: antifraud-postgres
+    environment:
+      POSTGRES_DB: antifrauddb
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_USER: postgres
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U postgres
+      timeout: 5s
+      interval: 5s
+      retries: 5
+      start_period: 5s
+    image: postgres:14
+    networks:
+      antifraud-net: null
+    ports:
+    - mode: ingress
+      target: 5432
+      published: "5432"
+      protocol: tcp
+  webapi:
+    build:
+      context: /Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge
+      dockerfile: WebApi/Dockerfile
+      labels:
+        com.microsoft.created-by: visual-studio
+        com.microsoft.visual-studio.project-name: WebApi
+      target: base
+    container_name: antifraud-webapi
+    depends_on:
+      postgres:
+        condition: service_healthy
+    entrypoint:
+    - tail
+    - -f
+    - /dev/null
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_LOGGING__CONSOLE__DISABLECOLORS: "true"
+      ASPNETCORE_URLS: https://+:443;http://+:80
+      ConnectionStrings__ConnectionDatabase: Host=postgres;Port=5432;Database=antifrauddb;Username=postgres;Password=postgres
+      DOTNET_USE_POLLING_FILE_WATCHER: "1"
+      Kafka__BootstrapServers: kafka:9092
+      Kafka__TopicPending: transactions-pending
+      NUGET_FALLBACK_PACKAGES: ""
+    image: webapi:dev
+    labels:
+      com.microsoft.visualstudio.debuggee.arguments: ' --additionalProbingPath /root/.nuget/packages  "/app/bin/Debug/net8.0/WebApi.dll"'
+      com.microsoft.visualstudio.debuggee.killprogram: /bin/sh -c "if PID=$$(pidof
+        dotnet); then kill $$PID; fi"
+      com.microsoft.visualstudio.debuggee.program: dotnet
+      com.microsoft.visualstudio.debuggee.workingdirectory: /app
+    networks:
+      antifraud-net: null
+    ports:
+    - mode: ingress
+      target: 80
+      published: "7273"
+      protocol: tcp
+    - mode: ingress
+      target: 443
+      published: "7274"
+      protocol: tcp
+    tty: true
+    volumes:
+    - type: bind
+      source: /Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/WebApi
+      target: /app
+      bind:
+        create_host_path: true
+    - type: bind
+      source: /Users/carlosfonseca/vsdbg/vs2017u5
+      target: /remote_debugger
+      bind:
+        create_host_path: true
+    - type: bind
+      source: /Users/carlosfonseca/.aspnet/https
+      target: /root/.aspnet/https
+      read_only: true
+      bind:
+        create_host_path: true
+    - type: bind
+      source: /Users/carlosfonseca/.microsoft/usersecrets
+      target: /root/.microsoft/usersecrets
+      read_only: true
+      bind:
+        create_host_path: true
+    - type: bind
+      source: /Users/carlosfonseca/.nuget/packages/
+      target: /root/.nuget/packages
+      read_only: true
+      bind:
+        create_host_path: true
+    - type: bind
+      source: /Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge
+      target: /src
+      bind:
+        create_host_path: true
+  zookeeper:
+    environment:
+      ZOOKEEPER_CLIENT_PORT: "2181"
+    image: confluentinc/cp-zookeeper:5.5.3
+    networks:
+      antifraud-net: null
+networks:
+  antifraud-net:
+    name: dockercompose11977468697946499998_antifraud-net

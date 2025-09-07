@@ -1,0 +1,11 @@
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/bin/Debug/net8.0/Utils.deps.json
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/bin/Debug/net8.0/Utils.dll
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/bin/Debug/net8.0/Utils.pdb
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/obj/Debug/net8.0/Utils.GeneratedMSBuildEditorConfig.editorconfig
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/obj/Debug/net8.0/Utils.AssemblyInfoInputs.cache
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/obj/Debug/net8.0/Utils.AssemblyInfo.cs
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/obj/Debug/net8.0/Utils.csproj.CoreCompileInputs.cache
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/obj/Debug/net8.0/Utils.dll
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/obj/Debug/net8.0/refint/Utils.dll
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/obj/Debug/net8.0/Utils.pdb
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Utils/obj/Debug/net8.0/ref/Utils.dll

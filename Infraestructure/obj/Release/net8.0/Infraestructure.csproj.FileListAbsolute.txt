@@ -1,0 +1,17 @@
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/bin/Release/net8.0/Infraestructure.deps.json
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/bin/Release/net8.0/Infraestructure.dll
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/bin/Release/net8.0/Infraestructure.pdb
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/bin/Release/net8.0/Domain.dll
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/bin/Release/net8.0/Utils.dll
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/bin/Release/net8.0/Domain.pdb
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/bin/Release/net8.0/Utils.pdb
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/obj/Release/net8.0/Infraestructure.csproj.AssemblyReference.cache
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/obj/Release/net8.0/Infraestructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/obj/Release/net8.0/Infraestructure.AssemblyInfoInputs.cache
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/obj/Release/net8.0/Infraestructure.AssemblyInfo.cs
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/obj/Release/net8.0/Infraestructure.csproj.CoreCompileInputs.cache
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/obj/Release/net8.0/Infraest.B0D41582.Up2Date
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/obj/Release/net8.0/Infraestructure.dll
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/obj/Release/net8.0/refint/Infraestructure.dll
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/obj/Release/net8.0/Infraestructure.pdb
+/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/obj/Release/net8.0/ref/Infraestructure.dll

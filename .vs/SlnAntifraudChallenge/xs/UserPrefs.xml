@@ -1,0 +1,130 @@
+﻿<Properties StartupConfiguration="{C79C6592-75D4-440C-84B4-826B8164D2F5}|Default">
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.ItemProperties.docker-compose PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore>
+      <Breakpoint file="/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/Messaging/KafkaTransactionConsumer.cs" relfile="Infraestructure/Messaging/KafkaTransactionConsumer.cs" line="16" column="1" />
+      <Breakpoint file="/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/Messaging/KafkaTransactionConsumer.cs" relfile="Infraestructure/Messaging/KafkaTransactionConsumer.cs" line="22" column="1" />
+      <Breakpoint enabled="false" file="/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Application/Implementations/Services/KafkaTransactionPublisher.cs" relfile="Application/Implementations/Services/KafkaTransactionPublisher.cs" line="31" column="1" />
+      <Breakpoint file="/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/Messaging/KafkaProducer.cs" relfile="Infraestructure/Messaging/KafkaProducer.cs" line="25" column="1" />
+      <Breakpoint file="/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/Messaging/KafkaProducer.cs" relfile="Infraestructure/Messaging/KafkaProducer.cs" line="18" column="1" />
+      <Breakpoint file="/Users/carlosfonseca/Documents/antifraud-challenge/SlnAntifraudChallenge/Infraestructure/Messaging/AntiFraudConsumer.cs" relfile="Infraestructure/Messaging/AntiFraudConsumer.cs" line="52" column="1" />
+    </BreakpointStore>
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workbench ActiveDocument="Application/Implementations/Repositories/TransactionsRepository.cs">
+    <Files>
+      <File FileName="Infraestructure/Persistence/Dapper/IFactoryConnection.cs" />
+      <File FileName="Infraestructure/Persistence/Dapper/FactoryConnection.cs" />
+      <File FileName="Domain/Entities/Transactions.cs" />
+      <File FileName="Domain/Dtos/TransactionsDto.cs" Line="1" Column="1" />
+      <File FileName="Domain/Models/TransactionFindById.cs" />
+      <File FileName="Domain/Interfaces/Generics/IGenericRepository.cs" />
+      <File FileName="Domain/Interfaces/Generics/IUnitOfWork.cs" Line="12" Column="80" />
+      <File FileName="Infraestructure/Persistence/EntityFrameworkCore/Configs/TransactionsConfig.cs" />
+      <File FileName="Application/Implementations/Generics/UnitOfWork.cs" Line="54" Column="6" />
+      <File FileName="Application/Mediators/TransactionsMD/TransactionsCreateAsyncMd.cs" Line="60" Column="1" />
+      <File FileName="Application/Mediators/TransactionsMD/TransactionsFindByIdAsyncMd.cs" Line="40" Column="14" />
+      <File FileName="Domain/Dtos/ResponseGenericDto.cs" Line="7" Column="1" />
+      <File FileName="Utils/Functions/GenericFunctions.cs" />
+      <File FileName="WebApi/Middlewares/ErrorHandlerMiddleware.cs" Line="33" Column="14" />
+      <File FileName="WebApi/Dockerfile" Line="24" Column="13" />
+      <File FileName="WebApi/Controllers/TransactionsController.cs" Line="29" Column="10" />
+      <File FileName="docker-compose.yml" Line="35" Column="25" />
+      <File FileName="WebApi/appsettings.json" Line="8" Column="22" />
+      <File FileName="WebApi/appsettings.Development.json" />
+      <File FileName="docker-compose.override.yml" Line="7" Column="43" />
+      <File FileName="Application/Application.csproj" />
+      <File FileName="Infraestructure/Infraestructure.csproj" Line="1" Column="1" />
+      <File FileName="Infraestructure/Persistence/EntityFrameworkCore/AntifraudChallengeContext.cs" Line="1" Column="1" />
+      <File FileName="Domain/Models/TransactionCreateModel.cs" Line="12" Column="1" />
+      <File FileName="Infraestructure/Messaging/KafkaProducer.cs" Line="38" Column="62" />
+      <File FileName="Application/Implementations/Services/TransactionPublisher.cs" Line="31" Column="16" />
+      <File FileName="Application/Implementations/Repositories/TransactionsRepository.cs" Line="15" Column="13" />
+      <File FileName="WebApi/WebApi.http" Line="8" Column="1" />
+      <File FileName="WebApi/WebApi.csproj" Line="1" Column="1" />
+      <File FileName="docker-compose.dcproj" Line="17" Column="15" />
+      <File FileName="Infraestructure/Messaging/KafkaTopicInitializer.cs" Line="17" Column="14" />
+      <File FileName="Domain/Interfaces/Services/Kafka/ITransactionPublisher.cs" Line="1" Column="15" />
+      <File FileName="Application/Implementations/Generics/GenericRepository.cs" NotebookId="1" />
+      <File FileName="Utils/Enums/GenericItems.cs" Line="17" Column="25" NotebookId="1" />
+      <File FileName="Domain/Tables/TableTransactions.cs" Line="3" Column="15" NotebookId="1" />
+      <File FileName="Domain/Interfaces/Repositories/ITransactionsRepository.cs" Line="12" Column="2" NotebookId="1" />
+      <File FileName="Infraestructure/Messaging/AntiFraudConsumer.cs" Line="97" Column="2" NotebookId="1" />
+      <File FileName="WebApi/Program.cs" Line="85" Column="1" NotebookId="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="SlnAntifraudChallenge" expanded="True">
+            <Node name="1. Domain" expanded="True">
+              <Node name="Domain" expanded="True">
+                <Node name="Dtos" expanded="True" />
+                <Node name="Entities" expanded="True" />
+                <Node name="Interfaces" expanded="True">
+                  <Node name="Generics" expanded="True" />
+                  <Node name="Repositories" expanded="True" />
+                  <Node name="Services" expanded="True">
+                    <Node name="Kafka" expanded="True" />
+                  </Node>
+                </Node>
+                <Node name="Models" expanded="True" />
+                <Node name="Tables" expanded="True" />
+              </Node>
+            </Node>
+            <Node name="2. Infrastructure" expanded="True">
+              <Node name="Infraestructure" expanded="True">
+                <Node name="Dependencies" expanded="True" />
+                <Node name="Messaging" expanded="True" />
+              </Node>
+            </Node>
+            <Node name="3. Application" expanded="True">
+              <Node name="Application" expanded="True">
+                <Node name="Dependencies" expanded="True">
+                  <Node name="ProjectDependencies" expanded="True" />
+                </Node>
+                <Node name="ErrorHandler" expanded="True" />
+                <Node name="Implementations" expanded="True">
+                  <Node name="Generics" expanded="True" />
+                  <Node name="Repositories" expanded="True">
+                    <Node name="TransactionsRepository.cs" selected="True" />
+                  </Node>
+                  <Node name="Services" expanded="True" />
+                </Node>
+                <Node name="Mediators" expanded="True">
+                  <Node name="TransactionsMD" expanded="True" />
+                </Node>
+              </Node>
+            </Node>
+            <Node name="4. WebApi" expanded="True">
+              <Node name="WebApi" expanded="True">
+                <Node name="Dependencies" expanded="True">
+                  <Node name="PackageDependencies" expanded="True" />
+                </Node>
+                <Node name="Controllers" expanded="True" />
+                <Node name="Middlewares" expanded="True" />
+              </Node>
+            </Node>
+            <Node name="5. Test" expanded="True">
+              <Node name="Test" expanded="True" />
+            </Node>
+            <Node name="6. Utils" expanded="True">
+              <Node name="Utils" expanded="True">
+                <Node name="Enums" expanded="True" />
+                <Node name="Functions" expanded="True" />
+              </Node>
+            </Node>
+            <Node name="docker-compose" expanded="True">
+              <Node name="docker-compose.yml" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+      <Pad Id="MonoDevelop.Debugger.WatchPad">
+        <State />
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.ItemProperties.4._220WebApi.WebApi PreferredExecutionTarget="/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app" />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+</Properties>
